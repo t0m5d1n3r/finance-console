@@ -1,0 +1,36 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never post bank credentials, tokens, TANs, IBANs or real transactions.** Reproduce with `DEMO_MODE=true` if possible.
+        Security problems: please report privately (see SECURITY.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open …\n2. Click …"
+  - type: input
+    id: version
+    attributes:
+      label: Image version / tag
+      placeholder: "ghcr.io/t0m5d1n3r/finance-console:1.0.0"
+  - type: input
+    id: env
+    attributes:
+      label: Host and browser
+      placeholder: "Debian 12 / Docker 27, Firefox 133"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Output of `docker logs finance-console` (check that it contains nothing private)
+      render: text

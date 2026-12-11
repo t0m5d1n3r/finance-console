@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an idea or another bank
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?
+  - type: input
+    id: bank
+    attributes:
+      label: Another bank? Link to its public API documentation

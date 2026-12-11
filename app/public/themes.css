@@ -1,0 +1,94 @@
+/* Farbthemes: [data-theme][data-mode] auf <html> (gesetzt von theme.js) oder auf einer Vorschau-Kachel.
+   Jedes Theme definiert nur Farbvariablen; Layout bleibt in app.css. */
+[data-mode=dark]{color-scheme:dark;--shadow:none}
+[data-mode=light]{color-scheme:light;--shadow:0 1px 2px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.05)}
+
+/* 1 Standard (Grün) */
+[data-theme=standard][data-mode=light]{--bg:#f5f6f4;--surface:#fff;--surface2:#eef1ee;--text:#16201b;--muted:#5d6b63;--line:#dfe5e0;--brand:#0b6b4b;--brand-ink:#fff;--accent:#e7b800;--pos:#117a45;--neg:#c62828;--warn:#975a00;--info:#1f5fa8;
+  --c1:#0b6b4b;--c2:#e7b800;--c3:#1f5fa8;--c4:#c2185b;--c5:#6a4bc4;--c6:#e0662f;--c7:#00897b;--c8:#7a8a2c;--c9:#8d6e63;--c10:#546e7a}
+[data-theme=standard][data-mode=dark]{--bg:#0e1411;--surface:#161e19;--surface2:#1d2822;--text:#e8efe9;--muted:#93a39a;--line:#26332b;--brand:#2fb582;--brand-ink:#04140d;--accent:#ffd23f;--pos:#4cd08a;--neg:#ff7a7a;--warn:#ffb84d;--info:#6ab0ff;
+  --c1:#2fb582;--c2:#ffd23f;--c3:#6ab0ff;--c4:#f06292;--c5:#a68bff;--c6:#ff8a50;--c7:#26c6b0;--c8:#b5c254;--c9:#bcaaa4;--c10:#90a4ae}
+
+/* 2 Nord */
+[data-theme=nord][data-mode=light]{--bg:#eceff4;--surface:#f8f9fb;--surface2:#e5e9f0;--text:#2e3440;--muted:#4c566a;--line:#d8dee9;--brand:#57779f;--brand-ink:#fff;--accent:#c19a3b;--pos:#5b7a43;--neg:#a5434c;--warn:#9c4f2a;--info:#4a6a94;
+  --c1:#5e81ac;--c2:#c19a3b;--c3:#81a1c1;--c4:#b48ead;--c5:#6f8f55;--c6:#d08770;--c7:#5f9e9d;--c8:#bf616a;--c9:#4c566a;--c10:#88c0d0}
+[data-theme=nord][data-mode=dark]{--bg:#2e3440;--surface:#3b4252;--surface2:#434c5e;--text:#eceff4;--muted:#a4afc2;--line:#4c566a;--brand:#88c0d0;--brand-ink:#2e3440;--accent:#ebcb8b;--pos:#a3be8c;--neg:#e89da5;--warn:#e2b6a8;--info:#a3bcd8;
+  --c1:#88c0d0;--c2:#ebcb8b;--c3:#81a1c1;--c4:#b48ead;--c5:#a3be8c;--c6:#d08770;--c7:#8fbcbb;--c8:#bf616a;--c9:#5e81ac;--c10:#d8dee9}
+
+/* 3 Dracula (hell: Alucard) */
+[data-theme=dracula][data-mode=light]{--bg:#fffbeb;--surface:#fffef8;--surface2:#f4efd9;--text:#1f1f1f;--muted:#635d97;--line:#e6e0c6;--brand:#644ac9;--brand-ink:#fff;--accent:#846e15;--pos:#14710a;--neg:#cb3a2a;--warn:#a34d14;--info:#036a96;
+  --c1:#644ac9;--c2:#846e15;--c3:#036a96;--c4:#a3144d;--c5:#14710a;--c6:#a34d14;--c7:#cb3a2a;--c8:#635d97;--c9:#1f1f1f;--c10:#8f7fd6}
+[data-theme=dracula][data-mode=dark]{--bg:#21222c;--surface:#282a36;--surface2:#343746;--text:#f8f8f2;--muted:#a3a9cc;--line:#44475a;--brand:#bd93f9;--brand-ink:#21222c;--accent:#f1fa8c;--pos:#50fa7b;--neg:#ff5555;--warn:#ffb86c;--info:#8be9fd;
+  --c1:#bd93f9;--c2:#f1fa8c;--c3:#8be9fd;--c4:#ff79c6;--c5:#50fa7b;--c6:#ffb86c;--c7:#ff5555;--c8:#6272a4;--c9:#f8f8f2;--c10:#9580ff}
+
+/* 4 Solarized */
+[data-theme=solarized][data-mode=light]{--bg:#fdf6e3;--surface:#fffbef;--surface2:#eee8d5;--text:#073642;--muted:#586e75;--line:#e4dcc4;--brand:#2076b2;--brand-ink:#fff;--accent:#b58900;--pos:#6c7a00;--neg:#c22b28;--warn:#ac4013;--info:#1f7f78;
+  --c1:#268bd2;--c2:#b58900;--c3:#2aa198;--c4:#d33682;--c5:#859900;--c6:#cb4b16;--c7:#6c71c4;--c8:#dc322f;--c9:#586e75;--c10:#93a1a1}
+[data-theme=solarized][data-mode=dark]{--bg:#002b36;--surface:#073642;--surface2:#0b4250;--text:#eee8d5;--muted:#93a1a1;--line:#164a56;--brand:#5aa7e0;--brand-ink:#002b36;--accent:#b58900;--pos:#93a51e;--neg:#e8807e;--warn:#e19879;--info:#3fbfb4;
+  --c1:#268bd2;--c2:#b58900;--c3:#2aa198;--c4:#d33682;--c5:#859900;--c6:#cb4b16;--c7:#6c71c4;--c8:#dc322f;--c9:#93a1a1;--c10:#586e75}
+
+/* 5 Gruvbox */
+[data-theme=gruvbox][data-mode=light]{--bg:#fbf1c7;--surface:#f9f5d7;--surface2:#f2e5bc;--text:#3c3836;--muted:#6f6359;--line:#d5c4a1;--brand:#946010;--brand-ink:#fbf1c7;--accent:#af3a03;--pos:#6e690c;--neg:#9d0006;--warn:#af3a03;--info:#076678;
+  --c1:#b57614;--c2:#076678;--c3:#af3a03;--c4:#8f3f71;--c5:#79740e;--c6:#427b58;--c7:#9d0006;--c8:#7c6f64;--c9:#458588;--c10:#d79921}
+[data-theme=gruvbox][data-mode=dark]{--bg:#1d2021;--surface:#282828;--surface2:#3c3836;--text:#ebdbb2;--muted:#a89984;--line:#504945;--brand:#fabd2f;--brand-ink:#282828;--accent:#fe8019;--pos:#b8bb26;--neg:#fb5e4c;--warn:#fe8019;--info:#83a598;
+  --c1:#fabd2f;--c2:#83a598;--c3:#fe8019;--c4:#d3869b;--c5:#b8bb26;--c6:#8ec07c;--c7:#fb4934;--c8:#a89984;--c9:#458588;--c10:#d79921}
+
+/* 6 Catppuccin (Latte / Mocha) */
+[data-theme=catppuccin][data-mode=light]{--bg:#eff1f5;--surface:#fbfbfd;--surface2:#e6e9ef;--text:#4c4f69;--muted:#6c6f85;--line:#ccd0da;--brand:#8839ef;--brand-ink:#fff;--accent:#df8e1d;--pos:#2f7d1f;--neg:#d20f39;--warn:#a55000;--info:#1e66f5;
+  --c1:#8839ef;--c2:#df8e1d;--c3:#1e66f5;--c4:#ea76cb;--c5:#40a02b;--c6:#fe640b;--c7:#179299;--c8:#d20f39;--c9:#7287fd;--c10:#04a5e5}
+[data-theme=catppuccin][data-mode=dark]{--bg:#181825;--surface:#1e1e2e;--surface2:#313244;--text:#cdd6f4;--muted:#a6adc8;--line:#383a50;--brand:#cba6f7;--brand-ink:#1e1e2e;--accent:#f9e2af;--pos:#a6e3a1;--neg:#f38ba8;--warn:#fab387;--info:#89b4fa;
+  --c1:#cba6f7;--c2:#f9e2af;--c3:#89b4fa;--c4:#f5c2e7;--c5:#a6e3a1;--c6:#fab387;--c7:#94e2d5;--c8:#f38ba8;--c9:#b4befe;--c10:#89dceb}
+
+/* 7 Tokyo Night (Day / Night) */
+[data-theme=tokyonight][data-mode=light]{--bg:#e1e2e7;--surface:#f4f4f7;--surface2:#e9e9ed;--text:#2f3a5f;--muted:#5a648f;--line:#c4c8da;--brand:#2a73d7;--brand-ink:#fff;--accent:#8c6c3e;--pos:#587539;--neg:#d0284f;--warn:#9d5100;--info:#007197;
+  --c1:#2e7de9;--c2:#8c6c3e;--c3:#9854f1;--c4:#007197;--c5:#587539;--c6:#b15c00;--c7:#118c74;--c8:#f52a65;--c9:#6172b0;--c10:#3760bf}
+[data-theme=tokyonight][data-mode=dark]{--bg:#16161e;--surface:#1a1b26;--surface2:#24283b;--text:#c0caf5;--muted:#8b93b8;--line:#2f3549;--brand:#7aa2f7;--brand-ink:#1a1b26;--accent:#e0af68;--pos:#9ece6a;--neg:#f7768e;--warn:#ff9e64;--info:#7dcfff;
+  --c1:#7aa2f7;--c2:#e0af68;--c3:#bb9af7;--c4:#7dcfff;--c5:#9ece6a;--c6:#ff9e64;--c7:#73daca;--c8:#f7768e;--c9:#565f89;--c10:#c0caf5}
+
+/* 8 One (Atom One Light / One Dark) */
+[data-theme=one][data-mode=light]{--bg:#eaeaeb;--surface:#fafafa;--surface2:#f0f0f1;--text:#383a42;--muted:#696c77;--line:#dbdbdc;--brand:#3b6fdf;--brand-ink:#fff;--accent:#c18401;--pos:#397f38;--neg:#c2493e;--warn:#8c6001;--info:#0173a5;
+  --c1:#4078f2;--c2:#c18401;--c3:#a626a4;--c4:#0184bc;--c5:#50a14f;--c6:#986801;--c7:#e45649;--c8:#696c77;--c9:#a0a1a7;--c10:#ca1243}
+[data-theme=one][data-mode=dark]{--bg:#21252b;--surface:#282c34;--surface2:#2f343e;--text:#dcdfe4;--muted:#9299a4;--line:#3e4451;--brand:#61afef;--brand-ink:#1b1f24;--accent:#e5c07b;--pos:#98c379;--neg:#e2757d;--warn:#d19a66;--info:#56b6c2;
+  --c1:#61afef;--c2:#e5c07b;--c3:#c678dd;--c4:#56b6c2;--c5:#98c379;--c6:#d19a66;--c7:#e06c75;--c8:#abb2bf;--c9:#5c6370;--c10:#be5046}
+
+/* 9 GitHub */
+[data-theme=github][data-mode=light]{--bg:#f6f8fa;--surface:#fff;--surface2:#eff2f5;--text:#1f2328;--muted:#59636e;--line:#d0d7de;--brand:#0969da;--brand-ink:#fff;--accent:#9a6700;--pos:#1a7f37;--neg:#cf222e;--warn:#946300;--info:#0969da;
+  --c1:#0969da;--c2:#d4a72c;--c3:#8250df;--c4:#1a7f37;--c5:#bc4c00;--c6:#bf3989;--c7:#1b7c83;--c8:#59636e;--c9:#cf222e;--c10:#9a6700}
+[data-theme=github][data-mode=dark]{--bg:#0d1117;--surface:#161b22;--surface2:#21262d;--text:#e6edf3;--muted:#8d96a0;--line:#30363d;--brand:#4493f8;--brand-ink:#0d1117;--accent:#d29922;--pos:#3fb950;--neg:#f85149;--warn:#d29922;--info:#58a6ff;
+  --c1:#4493f8;--c2:#d29922;--c3:#a371f7;--c4:#3fb950;--c5:#f78166;--c6:#db61a2;--c7:#39c5cf;--c8:#8d96a0;--c9:#f85149;--c10:#e3b341}
+
+/* 10 Rosé Pine (Dawn / Main) */
+[data-theme=rosepine][data-mode=light]{--bg:#faf4ed;--surface:#fffaf3;--surface2:#f2e9e1;--text:#464261;--muted:#6c6884;--line:#dfdad9;--brand:#7a62a0;--brand-ink:#fff;--accent:#ea9d34;--pos:#286983;--neg:#a65b70;--warn:#905c17;--info:#3d7d88;
+  --c1:#907aa9;--c2:#ea9d34;--c3:#286983;--c4:#d7827e;--c5:#56949f;--c6:#b4637a;--c7:#797593;--c8:#575279;--c9:#cecacd;--c10:#9893a5}
+[data-theme=rosepine][data-mode=dark]{--bg:#191724;--surface:#1f1d2e;--surface2:#26233a;--text:#e0def4;--muted:#908caa;--line:#403d52;--brand:#ebbcba;--brand-ink:#191724;--accent:#f6c177;--pos:#9ccfd8;--neg:#eb6f92;--warn:#f6c177;--info:#c4a7e7;
+  --c1:#ebbcba;--c2:#f6c177;--c3:#c4a7e7;--c4:#9ccfd8;--c5:#31748f;--c6:#eb6f92;--c7:#908caa;--c8:#e0def4;--c9:#6e6a86;--c10:#524f67}
+
+/* Diagrammfarben */
+.pal0{fill:var(--c1);background:var(--c1)}.pal1{fill:var(--c2);background:var(--c2)}.pal2{fill:var(--c3);background:var(--c3)}.pal3{fill:var(--c4);background:var(--c4)}.pal4{fill:var(--c5);background:var(--c5)}
+.pal5{fill:var(--c6);background:var(--c6)}.pal6{fill:var(--c7);background:var(--c7)}.pal7{fill:var(--c8);background:var(--c8)}.pal8{fill:var(--c9);background:var(--c9)}.pal9{fill:var(--c10);background:var(--c10)}
+
+/* Design-Auswahl */
+.modeseg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.modeseg button{all:unset;cursor:pointer;padding:7px 14px;color:var(--muted)}
+.modeseg button[aria-pressed=true]{background:var(--brand);color:var(--brand-ink);font-weight:600}
+.modeseg button:focus-visible{outline:2px solid var(--info);outline-offset:-2px}
+.themegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.themetile{all:unset;box-sizing:border-box;cursor:pointer;display:block;border-radius:12px;border:2px solid var(--line);overflow:hidden;background:var(--bg);color:var(--text)}
+.themetile[aria-pressed=true]{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand)}
+.themetile:focus-visible{outline:2px solid var(--info);outline-offset:2px}
+.themetile .tp{display:flex;gap:6px;padding:10px;height:62px}
+.themetile .tp .ts{width:22%;border-radius:6px;background:var(--surface);display:flex;flex-direction:column;gap:4px;padding:5px}
+.themetile .tp .ts i{display:block;height:5px;border-radius:3px;background:var(--line)}.themetile .tp .ts i:first-child{background:var(--brand)}
+.themetile .tp .tm{flex:1;border-radius:6px;background:var(--surface);padding:6px;display:flex;flex-direction:column;justify-content:space-between}
+.themetile .tp .tm b{display:block;height:6px;width:60%;border-radius:3px;background:var(--text);opacity:.8}
+.themetile .tp .tdots{display:flex;gap:4px}.themetile .tp .tdots i{width:10px;height:10px;border-radius:50%}
+.themetile .tn{padding:6px 10px 8px;font-size:.85rem;font-weight:600;background:var(--surface2)}
+.modal.wide{max-width:780px}
+.pill.themebtn{cursor:pointer;font:inherit;color:var(--text)}.pill.themebtn:hover{border-color:var(--brand)}.pill.themebtn:focus-visible{outline:2px solid var(--info);outline-offset:2px}
+
+/* Drucken/PDF immer hell und gut lesbar */
+@media print{
+  html[data-theme][data-mode]{color-scheme:light;--bg:#fff;--surface:#fff;--surface2:#f3f4f3;--text:#111;--muted:#555;--line:#ccc;--brand:#0b6b4b;--brand-ink:#fff;--accent:#b38f00;--pos:#117a45;--neg:#c62828;--warn:#b26a00;--info:#1f5fa8;--shadow:none;
+    --c1:#0b6b4b;--c2:#e7b800;--c3:#1f5fa8;--c4:#c2185b;--c5:#6a4bc4;--c6:#e0662f;--c7:#00897b;--c8:#7a8a2c;--c9:#8d6e63;--c10:#546e7a}
+  .themebtn{display:none!important}
+}

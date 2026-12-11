@@ -1,0 +1,39 @@
+# Finance Console – docker compose
+# Quick start:   docker compose up -d      → https://<docker-host>:8443
+# All settings are optional; copy .env.example to .env to change them.
+services:
+  finance-console:
+    image: ${IMAGE:-ghcr.io/t0m5d1n3r/finance-console:latest}
+    container_name: ${CONTAINER_NAME:-finance-console}
+    restart: ${RESTART_POLICY:-unless-stopped}
+    stop_grace_period: 10s
+    ports:
+      - "${BIND_ADDRESS:-0.0.0.0}:${HTTPS_PORT:-8443}:8443"
+    environment:
+      PUBLIC_HOST: ${PUBLIC_HOST:-}
+      ALLOWED_NETWORKS: ${ALLOWED_NETWORKS:-10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,127.0.0.0/8}
+      AUTO_LOCK_MINUTES: ${AUTO_LOCK_MINUTES:-15}
+      TRADING_ENABLED: ${TRADING_ENABLED:-false}
+      DEMO_MODE: ${DEMO_MODE:-false}
+      TLS: ${TLS:-on}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      TZ: ${TZ:-Europe/Berlin}
+      # NO bank credentials here – they are entered in the browser and stored
+      # encrypted (AES-256-GCM) in the data volume.
+    volumes:
+      - data:/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: ${MEM_LIMIT:-512m}
+    logging:
+      driver: json-file
+      options: { max-size: "5m", max-file: "3" }
+
+volumes:
+  data:
+    name: ${DATA_VOLUME:-finance-console-data}

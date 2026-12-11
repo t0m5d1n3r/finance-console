@@ -1,0 +1,9 @@
+data
+.env
+.env.*
+*.md
+compose*.yml
+.git
+.github
+docs
+test

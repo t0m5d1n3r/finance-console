@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Syntax check
+        run: for f in app/*.mjs app/demo/*.mjs app/public/*.mjs app/public/*.js; do node --check "$f"; done
+      - name: Tests
+        run: node --test test/
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t finance-console:ci .
+      - name: Smoke test (demo mode)
+        run: |
+          docker run -d --name fc -p 8443:8443 -e DEMO_MODE=true \
+            --read-only --tmpfs /tmp:size=16m --cap-drop ALL --security-opt no-new-privileges:true \
+            finance-console:ci
+          for i in $(seq 1 30); do
+            s=$(docker inspect -f '{{.State.Health.Status}}' fc)
+            [ "$s" = healthy ] && break
+            sleep 2
+          done
+          docker logs fc
+          [ "$s" = healthy ]
+          curl -fsk https://localhost:8443/api/state | grep -q '"demo":true'

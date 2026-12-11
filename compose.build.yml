@@ -1,0 +1,6 @@
+# Build the image from source instead of pulling it:
+#   docker compose -f compose.yml -f compose.build.yml up -d --build
+services:
+  finance-console:
+    build: .
+    image: ${IMAGE:-finance-console:local}
