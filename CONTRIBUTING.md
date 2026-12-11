@@ -21,7 +21,7 @@ Requires Node.js 22 or newer.
 ## Before opening a pull request
 
 ```bash
-node --test test/          # all tests must pass
+node --test "test/*.test.mjs"          # all tests must pass
 docker build -t finance-console:dev .
 ```
 

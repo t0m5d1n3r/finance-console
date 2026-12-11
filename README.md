@@ -270,7 +270,7 @@ No build step, no npm dependencies – only **Node.js 22+**.
 ```bash
 git clone https://github.com/t0m5d1n3r/finance-console.git && cd finance-console
 DEMO_MODE=true TLS=off DATA_DIR=./data node app/server.mjs     # http://localhost:8443
-node --test test/                                              # run all tests
+node --test "test/*.test.mjs"                                              # run all tests
 node scripts/screenshots.mjs                                   # regenerate docs/images (needs Chrome/Edge)
 ```
 

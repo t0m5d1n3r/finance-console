@@ -22,7 +22,7 @@ jobs:
       - name: Syntax check
         run: for f in app/*.mjs app/demo/*.mjs app/public/*.mjs app/public/*.js; do node --check "$f"; done
       - name: Tests
-        run: node --test test/
+        run: node --test "test/*.test.mjs"
 
   docker:
     runs-on: ubuntu-latest
